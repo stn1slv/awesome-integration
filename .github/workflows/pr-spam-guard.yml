@@ -194,13 +194,24 @@ jobs:
             if (awesomePRs.length > 3)  flags.push(`🚨 Submitter opened **${count(recent, awesomePRs.length)} PRs to other awesome lists in the last 14 days**`);
 
             // 3. Same project pitched to other repos
+            // When flagged, the matching PRs are linked in the report, so their maintainers see a backlink.
+            // PRs already linked in the awesome list section are not repeated.
+            const MAX_LISTED = 20;  // Links per report section
+            const listed = new Set(awesomePRs.slice(0, MAX_LISTED).map(p => p.html_url));
+            const projectPRs = [];
             for (const { name, owner } of entries) {
               // PRs to the author's own repos and to the linked project's repos are normal work
               const exclude = [author, owner].filter(Boolean).map(u => ` -user:${u}`).join('');
               const hits = await search(`"${name}" author:${author}${exclude} type:pr created:>=${since}`);
               const repos = new Set(hits.items.map(repoOf).filter(r => r !== thisRepo));
-              if (repos.size > 3) flags.push(`🚨 PRs mentioning ${code(name)} were opened in **${count(hits, repos.size)} other repos** in the last 14 days`);
-              else if (hits.total_count > hits.items.length) note(`Only the latest ${hits.items.length} of ${hits.total_count} PRs were checked for ${name}`);
+              if (repos.size > 3) {
+                flags.push(`🚨 PRs mentioning ${code(name)} were opened in **${count(hits, repos.size)} other repos** in the last 14 days`);
+                for (const p of hits.items) {
+                  if (repoOf(p) === thisRepo || listed.has(p.html_url)) continue;
+                  listed.add(p.html_url);
+                  projectPRs.push(p);
+                }
+              } else if (hits.total_count > hits.items.length) note(`Only the latest ${hits.items.length} of ${hits.total_count} PRs were checked for ${name}`);
             }
 
             // 4. Each added GitHub project against the CONTRIBUTING.md rules, and its star history
@@ -263,9 +274,11 @@ jobs:
             const profile = user
               ? `account age **${accountAgeDays} days**, ${user.followers} followers, ${user.public_repos} public repos`
               : 'profile could not be read';
-            const shown = awesomePRs.slice(0, 20);
-            const blastList = shown.map(p => `- ${code(p.title)} ([link](${p.html_url}), \`${p.state}\`)`).join('\n')
-              + (awesomePRs.length > shown.length ? `\n- and ${awesomePRs.length - shown.length} more` : '');
+            const listPRs = prs => {
+              const shown = prs.slice(0, MAX_LISTED);
+              return shown.map(p => `- ${code(p.title)} ([link](${p.html_url}), \`${p.state}\`)`).join('\n')
+                + (prs.length > shown.length ? `\n- and ${prs.length - shown.length} more` : '');
+            };
 
             const body = [
               `### 🛂 PR spam guard report`,
@@ -282,7 +295,10 @@ jobs:
                 ? `**Manual checks:**\n${manual.join('\n')}\n`
                 : null,
               awesomePRs.length > 0
-                ? `**Recent PRs to other awesome lists by this submitter (last 14 days):**\n\n${blastList}\n`
+                ? `**Recent PRs to other awesome lists by this submitter (last 14 days):**\n\n${listPRs(awesomePRs)}\n`
+                : null,
+              projectPRs.length > 0
+                ? `**Recent PRs in other repos that mention the added projects (last 14 days):**\n\n${listPRs(projectPRs)}\n`
                 : null,
               starauditFailed
                 ? `⚠️ StarAudit could not run (the download or the checksum check failed), so star history was not checked. See the workflow log.\n`
