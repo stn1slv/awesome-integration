@@ -9,6 +9,13 @@ on:
   # It is safe here because the workflow never checks out or runs PR code.
   pull_request_target:
     types: [opened]  # Not "reopened": closing and reopening would post a new comment each time
+  # Manual run for a PR that is already open. It always posts a new report.
+  workflow_dispatch:
+    inputs:
+      pr_number:
+        description: Number of the pull request to check
+        required: true
+        type: number
 
 permissions:
   pull-requests: write  # Permission to comment on pull requests
@@ -17,15 +24,18 @@ jobs:
   audit:
     runs-on: ubuntu-latest
     timeout-minutes: 10
-    # Skip bots and PRs from the repository owner, members and collaborators
+    # Skip bots and PRs from the repository owner, members and collaborators, except in manual runs
     if: >-
-      github.event.pull_request.user.type != 'Bot' &&
-      !contains(fromJSON('["OWNER", "MEMBER", "COLLABORATOR"]'), github.event.pull_request.author_association)
+      github.event_name == 'workflow_dispatch' || (
+        github.event.pull_request.user.type != 'Bot' &&
+        !contains(fromJSON('["OWNER", "MEMBER", "COLLABORATOR"]'), github.event.pull_request.author_association))
     steps:
       - name: Find list entries added by this PR
         id: entries
         continue-on-error: true  # The report is still posted, with a note, if this step fails
         uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0
+        env:
+          PR_NUMBER: ${{ github.event.pull_request.number || inputs.pr_number }}
         with:
           script: |
             // Entries look like "- [Name (⭐1k)](https://...)". They are keyed by link, so entries
@@ -43,7 +53,7 @@ jobs:
               files = await github.paginate(github.rest.pulls.listFiles, {
                 owner: context.repo.owner,
                 repo: context.repo.repo,
-                pull_number: context.payload.pull_request.number,
+                pull_number: Number(process.env.PR_NUMBER),
               });
             } catch (error) {
               problems.push(`Listing PR files failed: ${error.message}`);
@@ -112,10 +122,16 @@ jobs:
           ENTRY_PROBLEMS: ${{ steps.entries.outputs.problems }}
           ENTRIES_OUTCOME: ${{ steps.entries.outcome }}
           STARAUDIT_OUTCOME: ${{ steps.staraudit.outcome }}
+          PR_NUMBER: ${{ github.event.pull_request.number || inputs.pr_number }}
         with:
           script: |
             const fs = require('fs');
-            const pr = context.payload.pull_request;
+            // A manual run has no PR in the event payload, so it reads the PR from the API
+            const pr = context.payload.pull_request ?? (await github.rest.pulls.get({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              pull_number: Number(process.env.PR_NUMBER),
+            })).data;
             const author = pr.user.login;
             const thisRepo = `${context.repo.owner}/${context.repo.repo}`.toLowerCase();
             const DAY = 86400000;
