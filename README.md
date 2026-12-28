@@ -60,7 +60,6 @@ System integration is the process of linking together different IT systems (com
 - [Archestra (⭐4.5k)](https://github.com/archestra-ai/archestra) - An enterprise AI platform that combines an MCP registry, gateway, and orchestrator with guardrails for agent access to tools.
 - [Bifrost (⭐10k)](https://github.com/maximhq/bifrost) - A high-performance AI gateway written in Go that unifies more than 20 model providers behind a single OpenAI-compatible API, with failover, load balancing, semantic caching, and governance.
 - [Cloudflare AI Gateway](https://developers.cloudflare.com/ai-gateway/) - A managed gateway for AI traffic with dynamic routing, fallbacks, spend limits, and unified billing across model providers.
-- [Docker MCP Gateway (⭐1.6k)](https://github.com/docker/mcp-gateway) - Runs MCP servers as isolated containers with restricted privileges and managed secrets, exposing them to AI clients through one gateway endpoint.
 - [IBM ContextForge (⭐5k)](https://github.com/IBM/mcp-context-forge) - An AI gateway, registry, and proxy that federates MCP, A2A, and REST services behind a single endpoint with governance and observability.
 - [Kong AI Gateway](https://konghq.com/products/kong-ai-gateway) - Multi-LLM AI gateway built on Kong Gateway, offering semantic caching, prompt security, and AI observability through dedicated plugins.
 - [LiteLLM (⭐66k)](https://github.com/BerriAI/litellm) - An LLM gateway that exposes 100+ model providers through a unified OpenAI-compatible API, with spend tracking, fallbacks, and rate limiting.
@@ -102,7 +101,6 @@ System integration is the process of linking together different IT systems (com
 ### API Documentation
 *Explore a collection of tools and platforms designed to create, maintain, and present clear, concise, and user-friendly documentation for APIs. These resources facilitate seamless collaboration between developers and enable effective communication of API functionalities and specifications.*
 - [Bump.sh](https://bump.sh/) - Generates hosted API documentation and changelogs from OpenAPI and AsyncAPI definitions, with automatic breaking-change detection.
-- [DapperDox (⭐415)](https://github.com/DapperDox/dapperdox) - Generates elegant, interactive API documentation from OpenAPI/Swagger specs with easy customization and automated updates.
 - [EventCatalog (⭐3k)](https://github.com/event-catalog/eventcatalog) - A source-available catalog for documenting domains, services, messages, and schemas in event-driven architectures, with AsyncAPI and OpenAPI generators.
 - [Fern (⭐3.8k)](https://github.com/fern-api/fern) - Generates SDKs and interactive API documentation from OpenAPI or its own API definition format.
 - [GraphiQL (⭐16k)](https://github.com/graphql/graphiql) - An in-browser IDE for exploring GraphQL schemas and running queries interactively.
@@ -189,7 +187,6 @@ System integration is the process of linking together different IT systems (com
    - [posting (⭐12k)](https://github.com/darrenburns/posting) - A modern, terminal-based API client designed for efficient and seamless API interactions.
    - [Postman](https://www.postman.com/product/api-client/) - The industry-standard tool for API development and testing, featuring automation, mock servers, and collaborative documentation.
    - [Requestly (⭐6.7k)](https://github.com/requestly/requestly) - Lightweight Git-Friendly API Client Built for Modern Developers.
-   - [resty (⭐2.6k)](https://github.com/micha/resty) - A tiny command-line REST client implemented as shell functions around curl, handy for quick API exploration from the terminal.
    - [SoapUI (⭐1.7k)](https://github.com/SmartBear/soapui) - A comprehensive open-source solution for testing both SOAP and REST web services with extensive automation features.
    - [Wombat (⭐1.4k)](https://github.com/rogchap/wombat) - A cross-platform desktop gRPC client with automatic proto parsing, TLS support, and intuitive UI for testing unary, streaming, and bidirectional gRPC requests.
    - [xh (⭐8.3k)](https://github.com/ducaale/xh) - A fast, friendly CLI HTTP client that reimplements HTTPie's design with improved performance, HTTP/2 support, and built-in curl translation.
@@ -231,7 +228,6 @@ System integration is the process of linking together different IT systems (com
    - [Grafana k6 (⭐32k)](https://github.com/grafana/k6) - Open-source, JS-scriptable load-testing tool for CI/CD.
    - [Karate (⭐9k)](https://github.com/karatelabs/karate) - A unified testing framework that merges API automation, mocking, and performance testing with simple, expressive syntax.
    - [Locust (⭐28k)](https://github.com/locustio/locust) - A scalable load testing tool that defines user behaviour in plain Python code.
-   - [Pyresttest (⭐1.1k)](https://github.com/svanoort/pyresttest) - A Python-based testing tool offering easy YAML/JSON-driven REST API testing and microbenchmarking.
    - [ReadyAPI](https://smartbear.com/product/ready-api/) - A commercial API testing platform from SmartBear for automated functional and performance testing.
    - [REST Assured (⭐7.1k)](https://github.com/rest-assured/rest-assured) - A Java DSL that simplifies REST API testing with intuitive syntax and seamless integration into CI pipelines.
    - [RESTler (⭐2.9k)](https://github.com/microsoft/restler-fuzzer) - A stateful REST API fuzzing tool that automatically discovers security and reliability bugs by intelligently inferring producer-consumer dependencies from OpenAPI specifications.
@@ -308,7 +304,6 @@ System integration is the process of linking together different IT systems (com
 ### Data Integration
 *ETL (Extract, Transform, Load) and ELT (Extract, Load, Transform) are processes used to integrate and consolidate data from multiple sources. This section covers a range of open source and commercial tools for performing these tasks, including data ingestion, transformation, and loading into data warehouses or other data storage systems.*
 - [Airbyte (⭐22k)](https://github.com/airbytehq/airbyte) - Flexible, open-source data integration platform that builds ELT pipelines to move data from diverse sources to modern destinations.
-- [Apache InLong (⭐1.5k)](https://github.com/apache/inlong) - One-stop, full-scenario integration framework for massive data that supports data ingestion, synchronization, and subscription with real-time ETL capabilities.
 - [Apache NiFi (⭐6.3k)](https://github.com/apache/nifi) - Automated data integration tool with a visual interface that seamlessly extracts, transforms, and delivers data across systems.
 - [Apache SeaTunnel (⭐9.9k)](https://github.com/apache/seatunnel) - High-performance, distributed data integration platform supporting batch and streaming synchronization across hundreds of connectors.
 - [AWS Glue](https://aws.amazon.com/glue/) - Serverless data integration service for discovering, transforming, and loading data with batch and streaming ETL jobs and a central data catalog.
@@ -395,7 +390,6 @@ System integration is the process of linking together different IT systems (com
 - [Frends](https://frends.com/) - .NET-based iPaaS for hybrid integration, API management, and process automation, with visual modelling in BPMN 2.0.
 - [Google Cloud Application Integration](https://cloud.google.com/application-integration) - Google Cloud's iPaaS for connecting applications and data through a visual designer, triggers, and managed connectors.
 - [Jitterbit Harmony](https://www.jitterbit.com/platform/ipaas) - Comprehensive integration solution offering prebuilt workflows and automation templates to accelerate business processes.
-- [IBM Cloud Integration](https://www.ibm.com/cloud/integration) - Next-generation platform leveraging AI to streamline integration, increase scalability, and speed up deployment.
 - [IBM webMethods](https://www.ibm.com/products/webmethods) - All-in-one integration platform that unifies applications, simplifies processes, and boosts overall efficiency.
 - [Informatica Intelligent Cloud Services](https://www.informatica.com/products/cloud-integration.html) - Suite of cloud data management tools that accelerates productivity and simplifies application and data integration.
 - [Oracle Integration Cloud Service](https://www.oracle.com/integration/application-integration/) - Robust platform with prebuilt connectivity for both SaaS and on-premises apps, streamlining integration processes.
@@ -436,7 +430,6 @@ System integration is the process of linking together different IT systems (com
 - [Profisee](https://profisee.com/profisee-master-data-management-platform/) - Multi-domain MDM platform with a native Microsoft Fabric workload for modeling, matching, data quality, and stewardship.
 - [Reltio](https://www.reltio.com/products/multidomain-mdm) - Cloud-native, multi-domain MDM platform combining data quality, governance, and real-time analytics for a 360° view.
 - [SAP Master Data Governance](https://www.sap.com/products/master-data-governance.html) - Centralized solution that consolidates and governs master data to ensure consistency and high quality.
-- [SAS MDM](https://support.sas.com/en/software/mdm-support.html) - Unified platform that integrates data from diverse sources into accurate master records for improved efficiency.
 - [Semarchy xDM](https://www.semarchy.com/xdm/) - Multi-domain MDM platform supporting registry, consolidation, coexistence, and centralized styles, with data quality and governance.
 - [Stibo MDM](https://www.stibosystems.com/platform) - Proven multi-domain MDM solution focusing on data transparency and governance to provide a single source of truth.
 - [Tamr](https://www.tamr.com/) - AI-native MDM platform for entity resolution and golden record management.
