@@ -946,7 +946,7 @@ the Design of Network-based Software Architectures](https://www.ics.uci.edu/~fie
 <summary>Oracle</summary>
 
 - [Oracle Business Process Management Suite 12c Certified Implementation Specialist](https://mylearn.oracle.com/ou/exam/oracle-business-process-management-suite-12c-essentials-1z0-435/105037/110734/170527) - Validate your expertise in implementing Oracle BPM Suite 12c solution.
-- [Oracle Cloud Platform Application Integration 2025 Certified Professional](https://education.oracle.com/oracle-cloud-infrastructure-2024-application-integration-professional/pexam_1Z0-1042-25) - Validate your understanding of Oracle Application Integration to implement these Cloud services.
+- [Oracle Cloud Infrastructure Application Integration Professional](https://mylearn.oracle.com/ou/exam/oracle-cloud-infrastructure-application-integration-professional-1z0-1042-26-new/163295/161760/271311) - Validate your understanding of Oracle Application Integration to implement these Cloud services.
 - [Oracle Data Integrator 12c Certified Implementation Specialist](https://mylearn.oracle.com/ou/exam/oracle-data-integrator-12c-essentials-1z0-448/105037/110652/170365) - Validate your expertise in selling or implementing Oracle Data Integration 12c solutions.
 - [Oracle SOA Suite 12c Certified Implementation Specialist](https://mylearn.oracle.com/ou/exam/oracle-soa-suite-12c-essentials-1z0-434/105037/110646/170366) - Validate your expertise in implementing solutions based on Oracle SOA Suite 12c.
 
