@@ -68,7 +68,7 @@ System integration is the process of linking together different IT systems (com
 - [Obot (⭐1.3k)](https://github.com/obot-platform/obot) - An open-source MCP platform that combines server hosting, a registry, a gateway, and a chat client with access control and audit logging.
 - [OpenRouter](https://openrouter.ai/) - A hosted LLM gateway that gives access to more than 400 models from many providers through one API with routing and consolidated billing.
 - [Plano (⭐7.1k)](https://github.com/katanemo/plano) - An AI-native proxy server and data plane for agentic applications that handles model routing and request filtering outside application code.
-- [Portkey AI Gateway](https://github.com/Portkey-AI/gateway) - Open-source AI gateway that routes to 250+ LLMs with guardrails, caching, retries, and load balancing. The commercial version is now Prisma AIRS AI Gateway.
+- [Portkey AI Gateway (⭐13k)](https://github.com/Portkey-AI/gateway) - Open-source AI gateway that routes to 250+ LLMs with guardrails, caching, retries, and load balancing. The commercial version is now Prisma AIRS AI Gateway.
 - [ToolHive (⭐2.4k)](https://github.com/stacklok/toolhive) - A platform for running and managing MCP servers that aggregates their tools into virtual MCP servers with single sign-on, access policies, and auditing.
 
 <!--lint disable-->
@@ -105,7 +105,7 @@ System integration is the process of linking together different IT systems (com
 - [Fern](https://buildwithfern.com/) - Commercial platform that generates SDKs and interactive API documentation from OpenAPI or its own API definition format.
 - [GraphiQL (⭐16k)](https://github.com/graphql/graphiql) - An in-browser IDE for exploring GraphQL schemas and running queries interactively.
 - [Mintlify](https://mintlify.com/) - Hosted documentation platform that builds API references with an interactive playground from OpenAPI and AsyncAPI definitions.
-- [OpenAPI Explorer](https://github.com/Authress-Engineering/openapi-explorer) - Creates intuitive, interactive user interfaces from OpenAPI specs, simplifying API exploration and testing.
+- [OpenAPI Explorer (⭐351)](https://github.com/Authress-Engineering/openapi-explorer) - Creates intuitive, interactive user interfaces from OpenAPI specs, simplifying API exploration and testing.
 - [RapiDoc (⭐1.9k)](https://github.com/rapi-doc/RapiDoc) - Produces highly customizable, interactive API documentation with responsive design and rich configuration options.
 - [ReadMe](https://readme.com/) - Hosted developer hubs that turn OpenAPI definitions into interactive, personalized API documentation with usage metrics.
 - [Redoc (⭐26k)](https://github.com/Redocly/redoc) - Delivers clean, modern documentation with advanced theming, multi-language support, and seamless integration.
@@ -115,7 +115,7 @@ System integration is the process of linking together different IT systems (com
 - [Stoplight Elements (⭐2.4k)](https://github.com/stoplightio/elements) - Provides modular, attractive UI components for building comprehensive API reference and tutorial documentation.
 - [Swagger Studio](https://swagger.io/product/) - An integrated API design and documentation hub (formerly SwaggerHub) that enhances team collaboration, version control, and automated testing.
 - [Swagger UI (⭐29k)](https://github.com/swagger-api/swagger-ui) - Offers an interactive, in-browser tool for visualizing and testing APIs directly from OpenAPI specifications.
-- [Zudoku (⭐642)](https://github.com/zuplo/zudoku) - A customizable framework built on OpenAPI, focused on delivering exceptional developer experiences through quality documentation.
+- [Zudoku (⭐643)](https://github.com/zuplo/zudoku) - A customizable framework built on OpenAPI, focused on delivering exceptional developer experiences through quality documentation.
 
 <!--lint disable-->
 **[⬆ back to top](#contents)**
@@ -181,7 +181,7 @@ System integration is the process of linking together different IT systems (com
    - [gRPC UI (⭐5.9k)](https://github.com/fullstorydev/grpcui) - An interactive web-based tool for gRPC APIs, providing a browser-based interface for testing and exploring gRPC services with dynamic form generation.
    - [grpcurl (⭐12k)](https://github.com/fullstorydev/grpcurl) - A command-line tool for interacting with gRPC servers, enabling inspection and invocation of RPC methods with support for server reflection and protocol buffer files.
    - [Hoppscotch (⭐81k)](https://github.com/hoppscotch/hoppscotch) - A lightweight, web-based API development tool offering real-time testing with an intuitive interface.
-   - [HTTPie](https://github.com/httpie/cli) - An intuitive CLI HTTP client that simplifies crafting API requests and inspecting responses.
+   - [HTTPie (⭐38k)](https://github.com/httpie/cli) - An intuitive CLI HTTP client that simplifies crafting API requests and inspecting responses.
    - [HttpMaster](https://www.httpmaster.net/) - Free and lightweight desktop tool for HTTP testing and debugging.
    - [Insomnia (⭐40k)](https://github.com/Kong/insomnia) - A cross-platform client that streamlines API debugging and testing for both REST and GraphQL services.
    - [posting (⭐12k)](https://github.com/darrenburns/posting) - A modern, terminal-based API client designed for efficient and seamless API interactions.
@@ -195,7 +195,7 @@ System integration is the process of linking together different IT systems (com
 - Contract testing
    - [Pact](https://docs.pact.io/) - The de-facto standard for consumer-driven contract testing, with implementations in most major languages and a broker for sharing contracts between teams.
    - [Specmatic (⭐408)](https://github.com/specmatic/specmatic) - Turns OpenAPI, AsyncAPI, and gRPC specifications into executable contracts for contract-driven development and testing.
-   - [Stubborn Contract](https://github.com/stubborn-sh/stubborn-contract) - Consumer-driven contract testing for JVM applications (formerly Spring Cloud Contract), generating tests and stubs from Groovy or YAML contract definitions.
+   - [Stubborn Contract (⭐12)](https://github.com/stubborn-sh/stubborn-contract) - Consumer-driven contract testing for JVM applications (formerly Spring Cloud Contract), generating tests and stubs from Groovy or YAML contract definitions.
 - MQ clients
    - [AKHQ (⭐3.8k)](https://github.com/tchiotludo/akhq) - A web GUI for Apache Kafka to browse topics and data and manage consumer groups, Schema Registry, and Kafka Connect.
    - [JMSToolBox (⭐235)](https://github.com/jmstoolbox/jmstoolbox) - A universal JMS client offering broad compatibility and streamlined messaging testing across various brokers.
@@ -208,13 +208,13 @@ System integration is the process of linking together different IT systems (com
    - [Service Bus Explorer (⭐2.2k)](https://github.com/paolosalvatori/ServiceBusExplorer) - An advanced GUI for Azure Service Bus that enables in-depth testing and seamless management of topics, queues, and subscriptions.
 - Mocking tools
    - [Hoverfly (⭐2.5k)](https://github.com/SpectoLabs/hoverfly) - A lightweight API simulation tool that enables rapid HTTP(S) service virtualization for efficient testing.
-   - [Imposter](https://github.com/imposter-project/imposter) - A flexible mock server supporting REST, OpenAPI, SOAP, and more to simulate diverse API behaviors.
+   - [Imposter (⭐414)](https://github.com/imposter-project/imposter) - A flexible mock server supporting REST, OpenAPI, SOAP, and more to simulate diverse API behaviors.
    - [Microcks (⭐2.1k)](https://github.com/microcks/microcks) - A Kubernetes-native tool for API mocking and testing that supports AsyncAPI, OpenAPI, and Postman Collections.
    - [Mock Service Worker (MSW) (⭐18k)](https://github.com/mswjs/msw) - A seamless API mocking library for browser and Node.js that intercepts requests at the network level.
    - [Mockoon (⭐8.5k)](https://github.com/mockoon/mockoon) - A user-friendly tool for designing and running mock REST APIs with real-time simulation and easy setup.
-   - [MockServer](https://github.com/mock-server/mockserver-monorepo) - A powerful solution for mocking any HTTP/HTTPS-based service, streamlining integration testing.
+   - [MockServer (⭐5k)](https://github.com/mock-server/mockserver-monorepo) - A powerful solution for mocking any HTTP/HTTPS-based service, streamlining integration testing.
    - [Mocky (⭐2k)](https://github.com/MockyAbstract/Mocky) - A free online service that generates custom HTTP responses for testing API endpoints.
-   - [mountebank](https://github.com/mountebank-testing/mountebank) - A service virtualization tool that provides test doubles over the wire for HTTP, HTTPS, TCP, SMTP, and other protocols.
+   - [mountebank (⭐2.1k)](https://github.com/mountebank-testing/mountebank) - A service virtualization tool that provides test doubles over the wire for HTTP, HTTPS, TCP, SMTP, and other protocols.
    - [Prism (⭐5k)](https://github.com/stoplightio/prism) - An open-source HTTP mock server that replicates API behavior for early testing and validation.
    - [WireMock (⭐7.4k)](https://github.com/wiremock/wiremock) - A robust and flexible API mocking tool delivering reliable, real-time simulation for comprehensive testing.
 - Testing tools and frameworks
@@ -267,7 +267,7 @@ System integration is the process of linking together different IT systems (com
 <!--lint enable-->
 ### Business Rules Engine
 *Business Rules Engines and Business Rules Management Systems (BRMS) are software systems that allow organizations to define, manage, and execute business rules. These rules are used to automate decision-making processes, enforce business policies, and ensure regulatory compliance. A BRMS provides a way for organizations to centrally manage their business rules and make changes to them quickly and easily, without requiring changes to the underlying code. It is a valuable tool for businesses that need to be agile and respond quickly to changing market conditions.*
-- [Drools](https://github.com/apache/incubator-kie) - Open-source engine that supports advanced Decision Model and Notation (DMN) with Eclipse IDE integration for efficient rule development.
+- [Drools (⭐6.3k)](https://github.com/apache/incubator-kie) - Open-source engine that supports advanced Decision Model and Notation (DMN) with Eclipse IDE integration for efficient rule development.
 - [FICO Blaze Advisor](https://www.fico.com/en/products/fico-blaze-advisor) - Enterprise-grade decision engine that empowers both business and technical users with an intuitive interface for fast rule creation and management.
 - [IBM ODM](https://www.ibm.com/products/operational-decision-manager) - Scalable decision management system that streamlines rule authoring, testing, and updates while ensuring compliance and agility.
 - [json-rules-engine (⭐3.1k)](https://github.com/CacheControl/json-rules-engine) - JavaScript rules engine that evaluates business rules expressed as human-readable JSON.
@@ -462,7 +462,7 @@ System integration is the process of linking together different IT systems (com
 - [Magistrala (⭐2.6k)](https://github.com/absmach/magistrala) - Distributed, event-driven infrastructure for messaging supporting multiple protocols (HTTP, MQTT, WebSocket, CoAP) with strong security and IoT capabilities.
 - [NanoMQ (⭐2.6k)](https://github.com/nanomq/nanomq) - Ultra-lightweight, multi-threaded MQTT broker for edge and vehicle deployments, with bridging to protocols such as DDS and ZeroMQ.
 - [NATS (⭐21k)](https://github.com/nats-io/nats-server) - Lightweight, high-performance messaging system ideal for microservices and cloud-native architectures.
-- [Nisshi](https://github.com/nisshi-io/solace-nisshi) - Stateless, Kafka-compatible broker (formerly Tansu) with pluggable storage on S3, PostgreSQL, or SQLite.
+- [Nisshi (⭐1.9k)](https://github.com/nisshi-io/solace-nisshi) - Stateless, Kafka-compatible broker (formerly Tansu) with pluggable storage on S3, PostgreSQL, or SQLite.
 - [NSQ (⭐25k)](https://github.com/nsqio/nsq) - Realtime distributed messaging platform designed to operate at scale, handling billions of messages per day with decentralized topology.
 - [Oracle AQ](https://www.oracle.com/database/technologies/advanced-queuing.html) - Integrated messaging solution within Oracle databases, offering reliable and efficient message delivery.
 - [PGMQ (⭐5.4k)](https://github.com/pgmq/pgmq) - Lightweight message queue that runs as a PostgreSQL extension, offering an SQS-like API without a separate broker.
@@ -597,7 +597,7 @@ System integration is the process of linking together different IT systems (com
 - [Argo Workflows (⭐17k)](https://github.com/argoproj/argo-workflows) - Container-native workflow engine designed for orchestrating parallel jobs in Kubernetes-based, cloud-native environments.
 - [AWS Step Functions](https://aws.amazon.com/step-functions/) - Serverless orchestration service for composing AWS services and custom logic into visual state-machine workflows.
 - [Bonita (⭐179)](https://github.com/bonitasoft/bonita-engine) - Open-source BPMN engine with a designer interface to build and automate complex business processes.
-- [Cadence](https://github.com/cadence-workflow/cadence) - Fault-tolerant, stateful platform that reliably orchestrates long-running workflows and complex applications.
+- [Cadence (⭐9.6k)](https://github.com/cadence-workflow/cadence) - Fault-tolerant, stateful platform that reliably orchestrates long-running workflows and complex applications.
 - [Camunda (⭐4.3k)](https://github.com/camunda/camunda) - Process orchestration platform built on the horizontally scalable Zeebe engine, with full BPMN and DMN support.
 - [Conductor (⭐32k)](https://github.com/conductor-oss/conductor) - Durable workflow orchestration engine originally built at Netflix, now maintained by the community after the original repository was archived.
 - [Dagster (⭐16k)](https://github.com/dagster-io/dagster) - Data orchestrator with a declarative, asset-based programming model for building and observing data pipelines.
