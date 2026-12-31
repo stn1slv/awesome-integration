@@ -566,7 +566,7 @@ System integration is the process of linking together different IT systems (com
 - [Bytewax (⭐2k)](https://github.com/bytewax/bytewax) - Python stream processing framework built on Timely Dataflow, combining Python's ecosystem with Rust performance.
 - [Google Cloud Dataflow](https://cloud.google.com/dataflow) - Fully managed service for running Apache Beam streaming and batch pipelines with automatic scaling.
 - [Hazelcast (⭐6.6k)](https://github.com/hazelcast/hazelcast) - Real-time data platform that combines a stateful stream processing engine with a distributed in-memory data store.
-- [Kafka Streams](https://github.com/apache/kafka/tree/trunk/streams) - Client library for building streaming applications and microservices directly on top of Apache Kafka.
+- [Kafka Streams](https://kafka.apache.org/documentation/streams/) - Client library for building streaming applications and microservices directly on top of Apache Kafka.
 - [ksqlDB (⭐324)](https://github.com/confluentinc/ksql) - Database purpose-built for stream processing applications on Kafka, queried with SQL.
 - [Materialize (⭐6.4k)](https://github.com/MaterializeInc/materialize) - Source-available streaming database that keeps SQL views incrementally up to date over live operational data.
 - [Numaflow (⭐2.8k)](https://github.com/numaproj/numaflow) - Kubernetes-native, serverless platform for massively parallel stream and data processing, with exactly-once semantics and language-agnostic user code.
@@ -609,7 +609,7 @@ System integration is the process of linking together different IT systems (com
 - [Google Cloud Workflows](https://cloud.google.com/workflows) - Serverless orchestration to combine Google Cloud services and HTTP-based APIs into reliable, stateful workflows.
 - [Hatchet (⭐8.5k)](https://github.com/hatchet-dev/hatchet) - Orchestration engine for background tasks and durable workflows built on PostgreSQL, with DAGs, concurrency control, and SDKs for Python, TypeScript, Go, and Ruby.
 - [Inngest (⭐6.1k)](https://github.com/inngest/inngest) - Event-driven durable execution platform that runs reliable step functions inside your existing services.
-- [jBPM](https://github.com/apache/incubator-kie/tree/main/kogito-jbpm) - BPMN 2.0 workflow engine in Java from the Apache KIE project, embedded in Quarkus or Spring Boot services through Kogito.
+- [jBPM](https://kie.apache.org/jbpm/) - BPMN 2.0 workflow engine in Java from the Apache KIE project, embedded in Quarkus or Spring Boot services through Kogito.
 - [Kestra (⭐30k)](https://github.com/kestra-io/kestra) - Event-driven declarative orchestrator with workflows defined in YAML and hundreds of plugins for data and infrastructure automation.
 - [LittleHorse (⭐404)](https://github.com/littlehorse-enterprises/littlehorse) - High-throughput, low-latency microservice orchestration engine built on Kafka Streams, with SDKs in multiple languages.
 - [Operaton (⭐560)](https://github.com/operaton/operaton) - Community-maintained fork of Camunda 7 that provides an open-source BPMN 2.0 and DMN engine embeddable in Java applications.
