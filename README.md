@@ -229,7 +229,7 @@ System integration is the process of linking together different IT systems (com
    - [Keploy (⭐20k)](https://github.com/keploy/keploy) - A developer-centric API and integration testing tool that auto-generates tests and data-mocks from real traffic using eBPF, supporting any language without code changes.
    - [Locust (⭐28k)](https://github.com/locustio/locust) - A scalable load testing tool that defines user behaviour in plain Python code.
    - [ReadyAPI](https://smartbear.com/product/ready-api/) - A commercial API testing platform from SmartBear for automated functional and performance testing.
-   - [REST Assured (⭐7.1k)](https://github.com/rest-assured/rest-assured) - A Java DSL for testing REST services, also in CI pipelines.
+   - [REST Assured (⭐7.1k)](https://github.com/rest-assured/rest-assured) - A Java DSL for testing REST services, including in CI pipelines.
    - [RESTler (⭐2.9k)](https://github.com/microsoft/restler-fuzzer) - A stateful REST API fuzzing tool that automatically discovers security and reliability bugs by intelligently inferring producer-consumer dependencies from OpenAPI specifications.
    - [Schemathesis (⭐3.9k)](https://github.com/schemathesis/schemathesis) - A Python library that generates property-based tests from API schemas to find edge cases.
    - [Taurus (⭐2.1k)](https://github.com/Blazemeter/taurus) - An open-source automation framework for continuous testing.
@@ -412,7 +412,7 @@ System integration is the process of linking together different IT systems (com
 - [IBM Sterling Secure File Transfer](https://www.ibm.com/products/secure-file-transfer) - Scalable and high-performance MFT platform designed for secure, fast, and reliable file exchange.
 - [IBM webMethods MFT](https://www.ibm.com/products/webmethods-mft) - Integrated managed file transfer solution that supports flexible deployment across hybrid environments.
 - [JSCAPE MFT Server](https://www.jscape.com/products/file-transfer-servers/jscape-mft-server) - Secure, protocol-agnostic platform with automation and compliance.
-- [Oracle Managed File Transfer](https://www.oracle.com/middleware/technologies/mft/managed-file-transfer.html) - Oracle platform for secure file exchange and its management.
+- [Oracle Managed File Transfer](https://www.oracle.com/middleware/technologies/mft/managed-file-transfer.html) - Oracle platform for managing secure file transfers.
 - [Progress MOVEit](https://www.progress.com/moveit) - Secure, automated file transfer solution with guaranteed delivery, encryption, and compliance tools for regulated industries.
 - [TIBCO Managed File Transfer](https://www.tibco.com/products/tibco-managed-file-transfer) - MFT platform from TIBCO with central management, automation, and security controls.
 - [Titan MFT Server](https://southrivertech.com/titan-mft-server) - Enterprise-level MFT server offering high availability, failover capabilities, and efficient large-scale file automation.

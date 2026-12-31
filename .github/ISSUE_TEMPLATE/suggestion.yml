@@ -55,7 +55,7 @@ body:
           required: true
         - label: The item is actively maintained and has documentation in English.
           required: true
-        - label: The project was created at least 6 months ago.
+        - label: The project was created at least 6 months ago, or the item is not a software project.
           required: true
         - label: The project has at least 250 GitHub stars, is an essential niche tool, or is not hosted on GitHub.
           required: true
