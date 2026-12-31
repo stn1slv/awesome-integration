@@ -607,7 +607,7 @@ System integration is the process of linking together different IT systems (com
 - [Elsa Core (⭐7.9k)](https://github.com/elsa-workflows/elsa-core) - .NET library for running and managing workflows inside an application.
 - [Flowable (⭐9.7k)](https://github.com/flowable/flowable-engine) - Compact, efficient set of open-source engines for automating and scaling enterprise workflows.
 - [Google Cloud Workflows](https://cloud.google.com/workflows) - Serverless orchestration to combine Google Cloud services and HTTP-based APIs into reliable, stateful workflows.
-- [Hatchet (⭐8.5k)](https://github.com/hatchet-dev/hatchet) - Orchestration engine for background tasks and durable workflows built on PostgreSQL, with DAGs, concurrency control, and SDKs for Python, TypeScript, Go, and Ruby.
+- [Hatchet (⭐8.6k)](https://github.com/hatchet-dev/hatchet) - Orchestration engine for background tasks and durable workflows built on PostgreSQL, with DAGs, concurrency control, and SDKs for Python, TypeScript, Go, and Ruby.
 - [Inngest (⭐6.1k)](https://github.com/inngest/inngest) - Event-driven durable execution platform that runs reliable step functions inside your existing services.
 - [jBPM](https://kie.apache.org/jbpm/) - BPMN 2.0 workflow engine in Java from the Apache KIE project, embedded in Quarkus or Spring Boot services through Kogito.
 - [Kestra (⭐30k)](https://github.com/kestra-io/kestra) - Event-driven declarative orchestrator with workflows defined in YAML and hundreds of plugins for data and infrastructure automation.
