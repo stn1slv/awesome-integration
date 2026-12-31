@@ -1,0 +1,58 @@
+# This workflow runs on a monthly schedule and reports listed GitHub repositories
+# that moved or were archived more than 5 years ago. It does not change the list.
+name: Monthly project health report
+
+on:
+  schedule:
+    # Runs at 08:00 UTC on the 26th of every month, one day after the link check.
+    - cron: '0 8 26 * *'
+  workflow_dispatch: # Allows manual triggering for testing
+
+permissions:
+  contents: read
+  issues: write # Required to create or update the report issue.
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      GH_REPO: ${{ github.repository }}
+      ISSUE_TITLE: Monthly project health report
+      RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Check repositories
+        run: python3 .github/scripts/repo-health.py README.md report.md
+
+      # There is never more than one open report. It is updated while there is
+      # something to report and closed when everything is fixed. A new comment
+      # tells watchers about a change, because an edited issue does not.
+      - name: Create, update or close the GitHub issue
+        run: |
+          number="$(gh issue list --state open --label maintenance --limit 100 --json number,title \
+            --jq 'map(select(.title == env.ISSUE_TITLE)) | .[0].number // empty')"
+
+          if [ ! -f report.md ]; then
+            if [ -n "$number" ]; then
+              gh issue close "$number" --comment "Nothing left to report. Workflow run: $RUN_URL"
+            fi
+            exit 0
+          fi
+
+          cp report.md body.md
+          printf '\nWorkflow run: %s\n' "$RUN_URL" >> body.md
+          if [ -z "$number" ]; then
+            gh issue create --title "$ISSUE_TITLE" --label maintenance --body-file body.md
+            exit 0
+          fi
+
+          # Compare only the list entries, because the run link always changes.
+          gh issue view "$number" --json body --jq .body | tr -d '\r' | grep '^- ' > old.txt || true
+          grep '^- ' report.md > new.txt || true
+          gh issue edit "$number" --body-file body.md
+          if ! cmp -s old.txt new.txt; then
+            gh issue comment "$number" --body "The report has changed. Workflow run: $RUN_URL"
+          fi

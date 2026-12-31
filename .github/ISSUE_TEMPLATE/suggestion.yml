@@ -1,0 +1,61 @@
+name: Suggest a project or resource
+description: Suggest an integration project, tool or resource for the list
+title: "Suggestion: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for your suggestion. Please read the [contribution guidelines](https://github.com/stn1slv/awesome-integration/blob/main/CONTRIBUTING.md) first and create one issue for each suggestion.
+  - type: input
+    id: name
+    attributes:
+      label: Name
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Link
+      description: If the project is open source and hosted on GitHub, link to its repository.
+      placeholder: https://github.com/owner/repository
+    validations:
+      required: true
+  - type: input
+    id: category
+    attributes:
+      label: Category
+      description: The section of the README where the entry belongs, for example "API Gateway".
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: One or two neutral sentences with facts, such as protocols, license and deployment model.
+    validations:
+      required: true
+  - type: textarea
+    id: reason
+    attributes:
+      label: Why does it belong in the list?
+      description: Explain how the project differs from the entries that are already listed. For a commercial product that is not widely known, name the Forrester, IDC or Gartner report that recognizes it.
+    validations:
+      required: true
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Checklist
+      options:
+        - label: I have searched the list and previous suggestions to avoid duplicates.
+          required: true
+        - label: I am not the owner or maintainer of the suggested item, and I do not promote it on their behalf.
+          required: true
+        - label: I have not submitted the same item to many awesome lists at once.
+          required: true
+        - label: The item is actively maintained and has documentation in English.
+          required: true
+        - label: The project was created at least 6 months ago, or the item is not a software project.
+          required: true
+        - label: The project has at least 250 GitHub stars, is an essential niche tool, or is not hosted on GitHub.
+          required: true
