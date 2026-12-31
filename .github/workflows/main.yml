@@ -18,7 +18,7 @@ jobs:
       
       # Run awesome-lint to validate the awesome list format and content
       - name: Awesome lint
-        run: npx awesome-lint
+        run: npx --yes awesome-lint@2.3.0
       
       # Check all markdown files for broken links. Failed links are checked again
       # after a pause, so a temporary error on one site does not fail the job.
